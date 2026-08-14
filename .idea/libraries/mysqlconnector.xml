@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="mysqlconnector">
+    <CLASSES>
+      <root url="file://$PROJECT_DIR$/../../../mysqlconnector" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+    <jarDirectory url="file://$PROJECT_DIR$/../../../mysqlconnector" recursive="false" />
+  </library>
+</component>
